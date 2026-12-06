@@ -1,0 +1,410 @@
+{
+  "app_name": "1518452187",
+  "advertiser_name": "Appssociate",
+  "adv_manager": "Hedy",
+  "t0": "2026-12-05T09:00:00Z",
+  "t_end": "2026-12-05T18:00:00Z",
+  "event_duration_hours": 9,
+  "is_resolved": true,
+  "is_resolved_zh": "已恢复",
+  "recovery_ratio": 0.555,
+  "status": "partial",
+  "status_zh": "部分缓解",
+  "duration_tag": "Sustained Throttle",
+  "duration_tag_zh": "24小时内限流",
+  "abnormal_tags": [
+    "Send Limited",
+    "Offer Cool Limited",
+    "Multi-Layer Cascade"
+  ],
+  "abnormal_tags_zh": [
+    "发送成功率受阻",
+    "丢弃率走高",
+    "链路同步塌方·疑似MMP"
+  ],
+  "limit_score": 0.2529,
+  "limit_score_final": 0.3794,
+  "duration_multiplier_applied": 1.5,
+  "severity": "Medium",
+  "severity_zh": "中度",
+  "confidence_level": "High",
+  "pre_baseline_quality": "可信",
+  "cr_real_distorted": true,
+  "cr_real_distorted_zh": "CR失真",
+  "cascade_correlation": 1.0,
+  "metrics": {
+    "task_execution_rate": {
+      "pre": 1.0,
+      "during": 1.0,
+      "delta": 0.0
+    },
+    "send_success_rate": {
+      "pre": 0.975939,
+      "during": 0.54168,
+      "delta": -0.445
+    },
+    "pipeline_success_rate": {
+      "pre": 0.975939,
+      "during": 0.54168,
+      "delta": -0.445
+    },
+    "discard_rate": {
+      "pre": 0.217647,
+      "during": 0.984427,
+      "delta": 0.7668,
+      "delta_pp": 0.7667802470499383
+    },
+    "cr_nominal": {
+      "pre": 8e-06,
+      "during": 0.000212,
+      "delta": 24.2185
+    },
+    "cr_real": {
+      "pre": 9e-06,
+      "during": 0.000392,
+      "delta": 44.4358
+    },
+    "reject_rate": {
+      "pre": 0.0,
+      "during": 0.0,
+      "delta": 0.0,
+      "delta_pp": 0.0
+    },
+    "event_rate": {
+      "pre": 0.0,
+      "during": 0.0,
+      "delta": null
+    },
+    "install_per_hour": {
+      "pre": 1.67,
+      "during": 1.22,
+      "delta": -0.2667
+    },
+    "ts_success_per_hour": {
+      "pre": 193384.5,
+      "during": 3121.22,
+      "delta": -0.9839
+    },
+    "common_clicks_per_hour": {
+      "pre": 198152.17,
+      "during": 5762.11,
+      "delta": -0.9709
+    },
+    "revenue_per_hour": {
+      "pre": 0.0,
+      "during": 0.0,
+      "delta": null
+    }
+  },
+  "hourly_timeline": [
+    {
+      "dt": "2026-12-05T03:00:00Z",
+      "phase": "pre",
+      "clicks": 250301,
+      "ts_total": 250301,
+      "ts_success": 244953,
+      "oc_discard": 6462,
+      "installs": 0,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 0,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.9786337249951059,
+      "discard_rate": 0.025702523715768748,
+      "pipeline_success_rate": 0.9786337249951059
+    },
+    {
+      "dt": "2026-12-05T04:00:00Z",
+      "phase": "pre",
+      "clicks": 248731,
+      "ts_total": 248731,
+      "ts_success": 243522,
+      "oc_discard": 6228,
+      "installs": 2,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 2,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.9790576968693087,
+      "discard_rate": 0.024936936936936938,
+      "pipeline_success_rate": 0.9790576968693087
+    },
+    {
+      "dt": "2026-12-05T05:00:00Z",
+      "phase": "pre",
+      "clicks": 253204,
+      "ts_total": 253204,
+      "ts_success": 247985,
+      "oc_discard": 6342,
+      "installs": 0,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 0,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.9793881613244656,
+      "discard_rate": 0.024936400775379727,
+      "pipeline_success_rate": 0.9793881613244656
+    },
+    {
+      "dt": "2026-12-05T06:00:00Z",
+      "phase": "pre",
+      "clicks": 248152,
+      "ts_total": 248152,
+      "ts_success": 242976,
+      "oc_discard": 6787,
+      "installs": 4,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 4,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.979141816306135,
+      "discard_rate": 0.02717376072516746,
+      "pipeline_success_rate": 0.979141816306135
+    },
+    {
+      "dt": "2026-12-05T07:00:00Z",
+      "phase": "pre",
+      "clicks": 177794,
+      "ts_total": 177794,
+      "ts_success": 172885,
+      "oc_discard": 59139,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.9723893944677549,
+      "discard_rate": 0.2548831155397717,
+      "pipeline_success_rate": 0.9723893944677549
+    },
+    {
+      "dt": "2026-12-05T08:00:00Z",
+      "phase": "pre",
+      "clicks": 10731,
+      "ts_total": 10731,
+      "ts_success": 7986,
+      "oc_discard": 237834,
+      "installs": 3,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 3,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.7441990494828068,
+      "discard_rate": 0.9675128142543324,
+      "pipeline_success_rate": 0.7441990494828068
+    },
+    {
+      "dt": "2026-12-05T09:00:00Z",
+      "phase": "during",
+      "clicks": 2638,
+      "ts_total": 2638,
+      "ts_success": 0,
+      "oc_discard": 94809,
+      "installs": 3,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 3,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T10:00:00Z",
+      "phase": "during",
+      "clicks": 2629,
+      "ts_total": 2629,
+      "ts_success": 0,
+      "oc_discard": 253115,
+      "installs": 2,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 2,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T11:00:00Z",
+      "phase": "during",
+      "clicks": 2597,
+      "ts_total": 2597,
+      "ts_success": 0,
+      "oc_discard": 251563,
+      "installs": 0,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 0,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T12:00:00Z",
+      "phase": "during",
+      "clicks": 2564,
+      "ts_total": 2564,
+      "ts_success": 0,
+      "oc_discard": 134912,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T13:00:00Z",
+      "phase": "during",
+      "clicks": 2552,
+      "ts_total": 2552,
+      "ts_success": 0,
+      "oc_discard": 134368,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T14:00:00Z",
+      "phase": "during",
+      "clicks": 2587,
+      "ts_total": 2587,
+      "ts_success": 0,
+      "oc_discard": 251542,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T15:00:00Z",
+      "phase": "during",
+      "clicks": 2594,
+      "ts_total": 2594,
+      "ts_success": 0,
+      "oc_discard": 251212,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T16:00:00Z",
+      "phase": "during",
+      "clicks": 2621,
+      "ts_total": 2621,
+      "ts_success": 0,
+      "oc_discard": 173376,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.0,
+      "discard_rate": 1.0,
+      "pipeline_success_rate": 0.0
+    },
+    {
+      "dt": "2026-12-05T17:00:00Z",
+      "phase": "during",
+      "clicks": 31077,
+      "ts_total": 31077,
+      "ts_success": 28091,
+      "oc_discard": 230864,
+      "installs": 1,
+      "events": 0,
+      "revenue": 0.0,
+      "true_install": 1,
+      "reject_install": 0,
+      "task_execution_rate": 1.0,
+      "send_success_rate": 0.903916079415645,
+      "discard_rate": 0.891521692958236,
+      "pipeline_success_rate": 0.903916079415645
+    }
+  ],
+  "prt_pid_health": [
+    {
+      "prt": "benedmediail571",
+      "pid": "windyadsd_int",
+      "daily_clicks": 1252356.3,
+      "success_rate": 0.96803,
+      "baseline_success_rate": 0.990408,
+      "score": 0.023,
+      "rank": 1,
+      "status": "healthy",
+      "root_cause": ""
+    },
+    {
+      "prt": "benedmediail571",
+      "pid": "voltadszf_int",
+      "daily_clicks": 736686.6,
+      "success_rate": 0.954218,
+      "baseline_success_rate": 0.988045,
+      "score": 0.034,
+      "rank": 2,
+      "status": "healthy",
+      "root_cause": ""
+    },
+    {
+      "prt": "steptosalein614",
+      "pid": "windyadsd_int",
+      "daily_clicks": 0.0,
+      "success_rate": null,
+      "baseline_success_rate": null,
+      "score": 0.0,
+      "rank": 3,
+      "status": "unknown",
+      "root_cause": ""
+    }
+  ],
+  "warnings": [
+    {
+      "key": "cr_real_distorted",
+      "message": "⚠️ 真实CR当前数值不可信: 送出层塌方导致虚高, 请同时查看 ts_success"
+    },
+    {
+      "key": "pipeline_trend_only",
+      "message": "仅趋势观察, 不可解释为全系统真实成功率"
+    },
+    {
+      "key": "prt_pid_fraud_unavailable",
+      "message": "PRT/PID 维度的 Fraud 拦截率暂不可用 (block_report_hourly 缺字段)"
+    },
+    {
+      "key": "block_reason_day_only",
+      "message": "block_reason 仅 day 粒度, 不能强绑定到具体小时"
+    }
+  ],
+  "conclusion": "事件持续 9 小时, 时长标签为「24小时内限流」, 状态: 已恢复. 异常层级: 发送成功率受阻, 丢弃率走高. 同时命中「链路同步塌方·疑似MMP」, 强暗示 MMP 端或网络出站层共同根因. 综合判定严重度: 中度 (limit_score_final=0.379), 置信度: High. ⚠️ 真实CR当前数值不可信: 送出层塌方导致虚高, 请同时查看 ts_success"
+}
