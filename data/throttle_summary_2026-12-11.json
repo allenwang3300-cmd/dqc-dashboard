@@ -1,0 +1,136 @@
+{
+  "scan_date": "2026-12-11",
+  "scan_timestamp": "2026-12-12T05:13:59.944296+00:00",
+  "version": "v5.2",
+  "summary": {
+    "total_scanned": 4,
+    "candidates_found": 3,
+    "unique_app_count": 2,
+    "severe_count": 3,
+    "persistent_count": 3,
+    "alert_24h_count": 3
+  },
+  "alerts_24h": [
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T20:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T06:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    }
+  ],
+  "top_apps": [
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T20:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.7926,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": false
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T06:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.7102,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-11T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.7013,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    }
+  ],
+  "unaffected_apps": [
+    "com.zalora.android"
+  ]
+}
