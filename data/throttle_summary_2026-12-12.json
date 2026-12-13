@@ -1,0 +1,310 @@
+{
+  "scan_date": "2026-12-12",
+  "scan_timestamp": "2026-12-13T08:22:23.537326+00:00",
+  "version": "v5.2",
+  "summary": {
+    "total_scanned": 8,
+    "candidates_found": 8,
+    "unique_app_count": 7,
+    "severe_count": 5,
+    "persistent_count": 8,
+    "alert_24h_count": 7
+  },
+  "alerts_24h": [
+    {
+      "app_name": "553663691",
+      "advertiser_name": "mobisummer",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "br.com.bradesco.pdpjapp",
+      "advertiser_name": "Mobupps-Ria",
+      "adv_manager": "Ria",
+      "t0": "2026-12-12T05:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.taxis99",
+      "advertiser_name": "Solid",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Medium",
+      "severity_zh": "中度"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T10:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "improving",
+      "status_zh": "缓解中",
+      "severity": "Medium",
+      "severity_zh": "中度"
+    },
+    {
+      "app_name": "in.swiggy.android.toing",
+      "advertiser_name": "AutomateTech",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    }
+  ],
+  "top_apps": [
+    {
+      "app_name": "br.com.bradesco.pdpjapp",
+      "advertiser_name": "Mobupps-Ria",
+      "adv_manager": "Ria",
+      "t0": "2026-12-12T05:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.9812,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.8208,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": false
+    },
+    {
+      "app_name": "com.taxis99",
+      "advertiser_name": "Solid",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.7756,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "High",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "553663691",
+      "advertiser_name": "mobisummer",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Offer Cool Limited",
+        "Fraud Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "丢弃率走高",
+        "Fraud异常上升"
+      ],
+      "limit_score_final": 0.6475,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "High",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "in.swiggy.android.toing",
+      "advertiser_name": "AutomateTech",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.625,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Medium",
+      "cr_real_distorted": false
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T10:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "improving",
+      "status_zh": "缓解中",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.4262,
+      "severity": "Medium",
+      "severity_zh": "中度",
+      "confidence_level": "Low",
+      "cr_real_distorted": false
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-12T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.3147,
+      "severity": "Medium",
+      "severity_zh": "中度",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.globe.gcash.android",
+      "advertiser_name": "AutomateTech",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-12T09:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.2962,
+      "severity": "Light",
+      "severity_zh": "轻度",
+      "confidence_level": "Medium",
+      "cr_real_distorted": false
+    }
+  ],
+  "unaffected_apps": []
+}
