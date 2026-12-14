@@ -1,0 +1,210 @@
+{
+  "scan_date": "2026-12-13",
+  "scan_timestamp": "2026-12-14T08:53:42.969546+00:00",
+  "version": "v5.2",
+  "summary": {
+    "total_scanned": 5,
+    "candidates_found": 5,
+    "unique_app_count": 3,
+    "severe_count": 3,
+    "persistent_count": 5,
+    "alert_24h_count": 5
+  },
+  "alerts_24h": [
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T01:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Medium",
+      "severity_zh": "中度"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T15:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "solitaire.patience.card.games.klondike.free",
+      "advertiser_name": "Mobupps",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-13T13:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Medium",
+      "severity_zh": "中度"
+    },
+    {
+      "app_name": "solitaire.patience.card.games.klondike.free",
+      "advertiser_name": "Mobupps",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-13T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    }
+  ],
+  "top_apps": [
+    {
+      "app_name": "solitaire.patience.card.games.klondike.free",
+      "advertiser_name": "Mobupps",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-13T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.8857,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T15:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.8406,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": false
+    },
+    {
+      "app_name": "com.kubi.kucoin",
+      "advertiser_name": "Kucoin-Hedy",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T21:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.7715,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "solitaire.patience.card.games.klondike.free",
+      "advertiser_name": "Mobupps",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-13T13:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.4632,
+      "severity": "Medium",
+      "severity_zh": "中度",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-13T01:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited",
+        "Fraud Limited",
+        "Multi-Layer Cascade"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻",
+        "Fraud异常上升",
+        "链路同步塌方·疑似MMP"
+      ],
+      "limit_score_final": 0.4125,
+      "severity": "Medium",
+      "severity_zh": "中度",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    }
+  ],
+  "unaffected_apps": []
+}
