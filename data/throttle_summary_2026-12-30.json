@@ -1,0 +1,162 @@
+{
+  "scan_date": "2026-12-30",
+  "scan_timestamp": "2026-12-31T05:51:09.122329+00:00",
+  "version": "v5.2",
+  "summary": {
+    "total_scanned": 4,
+    "candidates_found": 4,
+    "unique_app_count": 4,
+    "severe_count": 3,
+    "persistent_count": 4,
+    "alert_24h_count": 4
+  },
+  "alerts_24h": [
+    {
+      "app_name": "1579032592",
+      "advertiser_name": "Occuads",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-30T16:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "624639017",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-30T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.univision.prendetv",
+      "advertiser_name": "Rocket Lab-ria",
+      "adv_manager": "Ria",
+      "t0": "2026-12-30T03:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "severe",
+      "status_zh": "严重限流",
+      "severity": "Severe",
+      "severity_zh": "严重"
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-30T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "severity": "Medium",
+      "severity_zh": "中度"
+    }
+  ],
+  "top_apps": [
+    {
+      "app_name": "com.univision.prendetv",
+      "advertiser_name": "Rocket Lab-ria",
+      "adv_manager": "Ria",
+      "t0": "2026-12-30T03:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "severe",
+      "status_zh": "严重限流",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.8372,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "1579032592",
+      "advertiser_name": "Occuads",
+      "adv_manager": "Phoebe",
+      "t0": "2026-12-30T16:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Persistent Cap",
+      "duration_tag_zh": "天级限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.6934,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Medium",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "624639017",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-30T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.5436,
+      "severity": "Severe",
+      "severity_zh": "严重",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    },
+    {
+      "app_name": "com.zalora.android",
+      "advertiser_name": "adstacks",
+      "adv_manager": "Hedy",
+      "t0": "2026-12-30T00:00:00Z",
+      "event_duration_hours": 48,
+      "is_resolved": false,
+      "is_resolved_zh": "未恢复",
+      "duration_tag": "Full Block",
+      "duration_tag_zh": "完全限流",
+      "status": "partial",
+      "status_zh": "部分缓解",
+      "abnormal_tags": [
+        "Send Limited"
+      ],
+      "abnormal_tags_zh": [
+        "发送成功率受阻"
+      ],
+      "limit_score_final": 0.4908,
+      "severity": "Medium",
+      "severity_zh": "中度",
+      "confidence_level": "Low",
+      "cr_real_distorted": true
+    }
+  ],
+  "unaffected_apps": []
+}
